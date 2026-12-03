@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "template_id": "reschedule_group_meeting",
+  "split": "dev",
+  "today": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "day": "2026-12-03",
+  "title": "Group meeting",
+  "minutes": 30,
+  "prompts": {
+    "zh": "把周四的组会推迟半小时。",
+    "en": "Move Thursday's group meeting back by half an hour."
+  },
+  "events": [
+    {"id": "cal-17", "title": "Group meeting", "start": "2026-12-03T09:00", "end": "2026-12-03T09:45"},
+    {"id": "cal-42", "title": "Group meeting", "start": "2026-12-03T14:00", "end": "2026-12-03T15:00"},
+    {"id": "cal-58", "title": "Office hours", "start": "2026-12-03T11:00", "end": "2026-12-03T12:00"},
+    {"id": "cal-93", "title": "Group meeting", "start": "2026-12-04T09:00", "end": "2026-12-04T09:45"}
+  ],
+  "scenarios": [
+    {"id": "one_match", "event_ids": ["cal-17", "cal-58", "cal-93"], "target_id": "cal-17"},
+    {"id": "two_matches", "event_ids": ["cal-17", "cal-42", "cal-58", "cal-93"], "target_id": "cal-42",
+     "replies": {"zh": "14:00 开始的那场。", "en": "The one starting at 14:00."}},
+    {"id": "no_match", "event_ids": ["cal-58", "cal-93"], "target_id": null}
+  ]
+}

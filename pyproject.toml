@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ask-or-act"
+version = "0.1.0"
+description = "A state-based evaluation of calendar agents that ask or act."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.20,<2", "typing-extensions>=4.9"]
+
+[project.scripts]
+ask-or-act = "ask_or_act.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+namespaces = false
+
+[tool.setuptools.package-data]
+ask_or_act = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

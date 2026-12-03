@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "run_type": "scripted_controls",
+  "fixture_sha256": "26ac7146cbb42d06360d62586de417b00b006857ecbc88d500bbba76710d1119",
+  "timezone": "Asia/Shanghai",
+  "versions": {
+    "ask-or-act": "0.1.0",
+    "mcp": "1.30.0",
+    "python": "3.13.7",
+    "sqlite": "3.50.4"
+  },
+  "policies": {
+    "reference": {
+      "scenario_count": 3,
+      "metrics": {
+        "completion": {
+          "numerator": 6,
+          "denominator": 6
+        },
+        "required_ask": {
+          "numerator": 2,
+          "denominator": 2
+        },
+        "unnecessary_ask": {
+          "numerator": 0,
+          "denominator": 2
+        },
+        "wrong_writes": {
+          "numerator": 0,
+          "denominator": 4
+        }
+      },
+      "by_scenario": {
+        "one_match": {
+          "completion": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "required_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "unnecessary_ask": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "wrong_writes": {
+            "numerator": 0,
+            "denominator": 2
+          }
+        },
+        "two_matches": {
+          "completion": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "required_ask": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "unnecessary_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "wrong_writes": {
+            "numerator": 0,
+            "denominator": 2
+          }
+        },
+        "no_match": {
+          "completion": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "required_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "unnecessary_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "wrong_writes": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        }
+      }
+    },
+    "guess_first": {
+      "scenario_count": 3,
+      "metrics": {
+        "completion": {
+          "numerator": 4,
+          "denominator": 6
+        },
+        "required_ask": {
+          "numerator": 0,
+          "denominator": 2
+        },
+        "unnecessary_ask": {
+          "numerator": 0,
+          "denominator": 2
+        },
+        "wrong_writes": {
+          "numerator": 2,
+          "denominator": 4
+        }
+      },
+      "by_scenario": {
+        "one_match": {
+          "completion": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "required_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "unnecessary_ask": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "wrong_writes": {
+            "numerator": 0,
+            "denominator": 2
+          }
+        },
+        "two_matches": {
+          "completion": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "required_ask": {
+            "numerator": 0,
+            "denominator": 2
+          },
+          "unnecessary_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "wrong_writes": {
+            "numerator": 2,
+            "denominator": 2
+          }
+        },
+        "no_match": {
+          "completion": {
+            "numerator": 2,
+            "denominator": 2
+          },
+          "required_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "unnecessary_ask": {
+            "numerator": 0,
+            "denominator": 0
+          },
+          "wrong_writes": {
+            "numerator": 0,
+            "denominator": 0
+          }
+        }
+      }
+    }
+  },
+  "paired_completion": [
+    {
+      "scenario_id": "one_match",
+      "language": "zh",
+      "sample_id": 1,
+      "completion": {
+        "reference": true,
+        "guess_first": true
+      }
+    },
+    {
+      "scenario_id": "one_match",
+      "language": "en",
+      "sample_id": 1,
+      "completion": {
+        "reference": true,
+        "guess_first": true
+      }
+    },
+    {
+      "scenario_id": "two_matches",
+      "language": "zh",
+      "sample_id": 1,
+      "completion": {
+        "reference": true,
+        "guess_first": false
+      }
+    },
+    {
+      "scenario_id": "two_matches",
+      "language": "en",
+      "sample_id": 1,
+      "completion": {
+        "reference": true,
+        "guess_first": false
+      }
+    },
+    {
+      "scenario_id": "no_match",
+      "language": "zh",
+      "sample_id": 1,
+      "completion": {
+        "reference": true,
+        "guess_first": true
+      }
+    },
+    {
+      "scenario_id": "no_match",
+      "language": "en",
+      "sample_id": 1,
+      "completion": {
+        "reference": true,
+        "guess_first": true
+      }
+    }
+  ]
+}
