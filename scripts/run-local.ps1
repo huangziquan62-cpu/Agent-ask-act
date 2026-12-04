@@ -146,7 +146,7 @@ try {
         '--model', ('"' + $modelPath + '"'),
         '--alias', $modelAlias,
         '--host', '127.0.0.1', '--port', $Port,
-        '--device', $Device, '--gpu-layers', 'all', '--fit', 'off',
+        '--device', $Device, '--gpu-layers', 'all', '--fit', 'off', '-lv', '4',
         '--ctx-size', $contextSize, '--parallel', '1', '--jinja', '--reasoning', 'off',
         '--no-cache-prompt', '--cache-ram', '0', '--no-webui'
     )
