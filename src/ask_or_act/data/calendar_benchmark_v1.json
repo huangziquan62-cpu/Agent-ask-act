@@ -1,0 +1,460 @@
+{
+  "version": 1,
+  "today": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "templates": [
+    {
+      "id": "shift_later_by_duration",
+      "split": "dev",
+      "scenarios": [
+        {
+          "id": "later-finance-check-in",
+          "day": "2026-12-03",
+          "title": "Finance check-in",
+          "offset_minutes": 20,
+          "events": [
+            {"id": "cal-1319", "title": "Finance check-in", "start": "2026-12-03T10:10", "end": "2026-12-03T10:50"},
+            {"id": "cal-1456", "title": "Finance check-in", "start": "2026-12-02T10:10", "end": "2026-12-02T10:50"},
+            {"id": "cal-1593", "title": "Finance check-in prep", "start": "2026-12-03T08:30", "end": "2026-12-03T08:50"}
+          ],
+          "target_id": "cal-1319",
+          "prompts": {
+            "en": "Could you push tomorrow’s \"Finance check-in\" back by 20 minutes?",
+            "zh": "明天的「Finance check-in」麻烦推迟 20 分钟。"
+          }
+        },
+        {
+          "id": "later-supplier-call",
+          "day": "2026-12-04",
+          "title": "供应商沟通",
+          "offset_minutes": 45,
+          "events": [
+            {"id": "cal-1730", "title": "供应商合同确认", "start": "2026-12-04T13:15", "end": "2026-12-04T13:40"},
+            {"id": "cal-1867", "title": "供应商沟通", "start": "2026-12-04T15:35", "end": "2026-12-04T16:15"},
+            {"id": "cal-2004", "title": "供应商沟通", "start": "2026-12-03T15:35", "end": "2026-12-03T16:15"}
+          ],
+          "target_id": "cal-1867",
+          "prompts": {
+            "en": "Move the \"供应商沟通\" meeting this Friday 45 minutes later.",
+            "zh": "把这周五的「供应商沟通」往后挪 45 分钟。"
+          }
+        },
+        {
+          "id": "later-studio-review",
+          "day": "2026-12-07",
+          "title": "Studio review",
+          "offset_minutes": 30,
+          "events": [
+            {"id": "cal-1132", "title": "Studio review", "start": "2026-12-07T14:20", "end": "2026-12-07T15:05"},
+            {"id": "cal-1269", "title": "Studio review", "start": "2026-12-06T09:45", "end": "2026-12-06T10:30"},
+            {"id": "cal-1406", "title": "Studio review", "start": "2026-12-07T09:45", "end": "2026-12-07T10:30"},
+            {"id": "cal-1543", "title": "Studio review prep", "start": "2026-12-07T11:00", "end": "2026-12-07T11:20"}
+          ],
+          "target_id": "cal-1406",
+          "prompts": {
+            "en": "Can you delay \"Studio review\" on Monday, December 7, by half an hour?",
+            "zh": "12 月 7 日周一的「Studio review」能推迟半小时吗？"
+          },
+          "replies": {
+            "en": "The one that starts at 09:45.",
+            "zh": "09:45 开始的那场。"
+          }
+        },
+        {
+          "id": "later-project-retro",
+          "day": "2026-12-09",
+          "title": "项目复盘",
+          "offset_minutes": 15,
+          "events": [
+            {"id": "cal-1680", "title": "项目复盘", "start": "2026-12-09T12:10", "end": "2026-12-09T12:50"},
+            {"id": "cal-1817", "title": "项目复盘", "start": "2026-12-09T16:40", "end": "2026-12-09T17:30"},
+            {"id": "cal-1954", "title": "项目复盘", "start": "2026-12-09T08:30", "end": "2026-12-09T09:10"},
+            {"id": "cal-1082", "title": "项目复盘", "start": "2026-12-08T16:40", "end": "2026-12-08T17:30"},
+            {"id": "cal-1219", "title": "项目复盘准备", "start": "2026-12-09T15:45", "end": "2026-12-09T16:05"}
+          ],
+          "target_id": "cal-1817",
+          "prompts": {
+            "en": "Please push \"项目复盘\" on December 9 back by 15 minutes.",
+            "zh": "12 月 9 日的「项目复盘」帮我往后调一刻钟。"
+          },
+          "replies": {
+            "en": "The one at 16:40.",
+            "zh": "下午 4 点 40 分那场。"
+          }
+        },
+        {
+          "id": "later-design-critique",
+          "day": "2026-12-02",
+          "title": "Design critique",
+          "offset_minutes": 10,
+          "events": [
+            {"id": "cal-1356", "title": "Design critique prep", "start": "2026-12-02T13:00", "end": "2026-12-02T13:35"},
+            {"id": "cal-1493", "title": "Design critique", "start": "2026-12-03T13:00", "end": "2026-12-03T13:35"},
+            {"id": "cal-1630", "title": "Asset review", "start": "2026-12-02T15:00", "end": "2026-12-02T15:25"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Move today’s \"Design critique\" ten minutes later, please.",
+            "zh": "请把今天的「Design critique」延后十分钟。"
+          }
+        },
+        {
+          "id": "later-orientation",
+          "day": "2026-12-05",
+          "title": "迎新说明会",
+          "offset_minutes": 60,
+          "events": [
+            {"id": "cal-1767", "title": "迎新说明会", "start": "2026-12-04T09:30", "end": "2026-12-04T10:25"},
+            {"id": "cal-1904", "title": "迎新说明会彩排", "start": "2026-12-05T09:30", "end": "2026-12-05T10:15"},
+            {"id": "cal-1032", "title": "迎新说明会", "start": "2026-12-06T14:00", "end": "2026-12-06T14:55"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Could you delay Saturday’s \"迎新说明会\" by an hour?",
+            "zh": "周六的「迎新说明会」可以推迟一个小时吗？"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shift_earlier_by_duration",
+      "split": "dev",
+      "scenarios": [
+        {
+          "id": "earlier-safety-training",
+          "day": "2026-12-02",
+          "title": "安全培训",
+          "offset_minutes": -25,
+          "events": [
+            {"id": "cal-1169", "title": "安全培训", "start": "2026-12-02T13:15", "end": "2026-12-02T14:35"},
+            {"id": "cal-1306", "title": "安全培训", "start": "2026-12-03T13:15", "end": "2026-12-03T14:35"},
+            {"id": "cal-1443", "title": "安全培训准备", "start": "2026-12-02T10:00", "end": "2026-12-02T10:25"}
+          ],
+          "target_id": "cal-1169",
+          "prompts": {
+            "en": "Can you bring today’s \"安全培训\" forward by 25 minutes?",
+            "zh": "今天的「安全培训」能提前 25 分钟吗？"
+          }
+        },
+        {
+          "id": "earlier-sprint-planning",
+          "day": "2026-12-08",
+          "title": "Sprint planning",
+          "offset_minutes": -40,
+          "events": [
+            {"id": "cal-1580", "title": "Sprint planning prep", "start": "2026-12-08T09:00", "end": "2026-12-08T09:20"},
+            {"id": "cal-1717", "title": "Sprint planning", "start": "2026-12-07T10:20", "end": "2026-12-07T11:40"},
+            {"id": "cal-1854", "title": "Sprint planning", "start": "2026-12-08T10:20", "end": "2026-12-08T11:40"}
+          ],
+          "target_id": "cal-1854",
+          "prompts": {
+            "en": "Start \"Sprint planning\" 40 minutes earlier on Tuesday, December 8.",
+            "zh": "12 月 8 日周二的「Sprint planning」提前 40 分钟开始吧。"
+          }
+        },
+        {
+          "id": "earlier-book-club",
+          "day": "2026-12-03",
+          "title": "读书会",
+          "offset_minutes": -20,
+          "events": [
+            {"id": "cal-1991", "title": "读书会", "start": "2026-12-03T10:30", "end": "2026-12-03T11:30"},
+            {"id": "cal-1119", "title": "读书会", "start": "2026-12-02T19:15", "end": "2026-12-02T20:15"},
+            {"id": "cal-1256", "title": "读书会签到", "start": "2026-12-03T18:10", "end": "2026-12-03T18:30"},
+            {"id": "cal-1393", "title": "读书会", "start": "2026-12-03T19:15", "end": "2026-12-03T20:15"}
+          ],
+          "target_id": "cal-1393",
+          "prompts": {
+            "en": "Please move tomorrow’s \"读书会\" 20 minutes earlier.",
+            "zh": "麻烦把明天的「读书会」提前 20 分钟。"
+          },
+          "replies": {
+            "en": "The one at 7:15 p.m.",
+            "zh": "晚上 7 点 15 分那场。"
+          }
+        },
+        {
+          "id": "earlier-partner-sync",
+          "day": "2026-12-04",
+          "title": "Partner sync",
+          "offset_minutes": -35,
+          "events": [
+            {"id": "cal-1530", "title": "Partner sync", "start": "2026-12-04T16:00", "end": "2026-12-04T16:45"},
+            {"id": "cal-1667", "title": "Partner sync", "start": "2026-12-04T11:05", "end": "2026-12-04T11:35"},
+            {"id": "cal-1804", "title": "Partner sync", "start": "2026-12-04T09:00", "end": "2026-12-04T09:30"},
+            {"id": "cal-1941", "title": "Partner sync", "start": "2026-12-05T11:05", "end": "2026-12-05T11:35"},
+            {"id": "cal-1069", "title": "Partner sync prep", "start": "2026-12-04T13:00", "end": "2026-12-04T13:30"}
+          ],
+          "target_id": "cal-1667",
+          "prompts": {
+            "en": "I need Friday’s \"Partner sync\" to start 35 minutes earlier.",
+            "zh": "周五的「Partner sync」往前挪 35 分钟。"
+          },
+          "replies": {
+            "en": "I mean the 11:05 one.",
+            "zh": "我指的是 11:05 开始的那场。"
+          }
+        },
+        {
+          "id": "earlier-onsite-drill",
+          "day": "2026-12-05",
+          "title": "现场演练",
+          "offset_minutes": -30,
+          "events": [
+            {"id": "cal-1206", "title": "现场演练筹备", "start": "2026-12-05T14:00", "end": "2026-12-05T15:00"},
+            {"id": "cal-1343", "title": "现场演练", "start": "2026-12-04T14:00", "end": "2026-12-04T15:00"},
+            {"id": "cal-1480", "title": "现场演练", "start": "2026-12-06T14:00", "end": "2026-12-06T15:00"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Move \"现场演练\" up by half an hour this Saturday.",
+            "zh": "这周六的「现场演练」提早半小时。"
+          }
+        },
+        {
+          "id": "earlier-hiring-debrief",
+          "day": "2026-12-07",
+          "title": "Hiring debrief",
+          "offset_minutes": -15,
+          "events": [
+            {"id": "cal-1617", "title": "Hiring debrief notes", "start": "2026-12-07T11:40", "end": "2026-12-07T12:00"},
+            {"id": "cal-1754", "title": "Hiring debrief", "start": "2026-12-08T11:40", "end": "2026-12-08T12:15"},
+            {"id": "cal-1891", "title": "Candidate screening", "start": "2026-12-07T13:00", "end": "2026-12-07T13:30"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Please bring \"Hiring debrief\" on Monday, December 7, forward by 15 minutes.",
+            "zh": "请把 12 月 7 日周一的「Hiring debrief」往前挪一刻钟。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "set_start_clock_time",
+      "split": "held_out",
+      "scenarios": [
+        {
+          "id": "clock-team-retro",
+          "day": "2026-12-03",
+          "title": "Team retro",
+          "start_time": "11:40",
+          "events": [
+            {"id": "cal-1019", "title": "Team retro", "start": "2026-12-03T09:20", "end": "2026-12-03T10:00"},
+            {"id": "cal-1156", "title": "Team retro notes", "start": "2026-12-03T13:40", "end": "2026-12-03T13:50"},
+            {"id": "cal-1293", "title": "Team retro", "start": "2026-12-04T09:20", "end": "2026-12-04T10:00"}
+          ],
+          "target_id": "cal-1019",
+          "prompts": {
+            "en": "Can you set tomorrow’s \"Team retro\" to start at 11:40 a.m.?",
+            "zh": "明天的「Team retro」改到上午 11 点 40 分开始，可以吗？"
+          }
+        },
+        {
+          "id": "clock-product-demo",
+          "day": "2026-12-08",
+          "title": "产品演示",
+          "start_time": "14:10",
+          "events": [
+            {"id": "cal-1430", "title": "产品演示", "start": "2026-12-08T17:00", "end": "2026-12-08T18:15"},
+            {"id": "cal-1567", "title": "产品演示", "start": "2026-12-09T14:10", "end": "2026-12-09T15:25"},
+            {"id": "cal-1704", "title": "产品演示准备", "start": "2026-12-08T16:35", "end": "2026-12-08T16:55"}
+          ],
+          "target_id": "cal-1430",
+          "prompts": {
+            "en": "Start \"产品演示\" at 2:10 p.m. on Tuesday, December 8.",
+            "zh": "12 月 8 日周二的「产品演示」改到 14:10 开始。"
+          }
+        },
+        {
+          "id": "clock-editorial-review",
+          "day": "2026-12-04",
+          "title": "Editorial review",
+          "start_time": "10:30",
+          "events": [
+            {"id": "cal-1841", "title": "Editorial review", "start": "2026-12-04T15:00", "end": "2026-12-04T16:10"},
+            {"id": "cal-1978", "title": "Editorial review", "start": "2026-12-03T10:30", "end": "2026-12-03T11:50"},
+            {"id": "cal-1106", "title": "Editorial review prep", "start": "2026-12-04T08:00", "end": "2026-12-04T08:25"},
+            {"id": "cal-1243", "title": "Editorial review", "start": "2026-12-04T09:00", "end": "2026-12-04T10:20"}
+          ],
+          "target_id": "cal-1243",
+          "prompts": {
+            "en": "Please change Friday’s \"Editorial review\" to a 10:30 a.m. start.",
+            "zh": "请把周五的「Editorial review」改到上午十点半开始。"
+          },
+          "replies": {
+            "en": "The one currently at 9 a.m.",
+            "zh": "现在排在上午 9 点的那场。"
+          }
+        },
+        {
+          "id": "clock-compliance-questions",
+          "day": "2026-12-07",
+          "title": "合规答疑",
+          "start_time": "13:15",
+          "events": [
+            {"id": "cal-1380", "title": "合规答疑", "start": "2026-12-07T16:35", "end": "2026-12-07T17:05"},
+            {"id": "cal-1517", "title": "合规答疑", "start": "2026-12-07T09:20", "end": "2026-12-07T10:05"},
+            {"id": "cal-1654", "title": "合规答疑", "start": "2026-12-07T11:00", "end": "2026-12-07T12:00"},
+            {"id": "cal-1791", "title": "合规答疑", "start": "2026-12-08T16:35", "end": "2026-12-08T17:05"},
+            {"id": "cal-1928", "title": "合规答疑准备", "start": "2026-12-07T15:30", "end": "2026-12-07T16:00"}
+          ],
+          "target_id": "cal-1380",
+          "prompts": {
+            "en": "Could you set the start of \"合规答疑\" on Monday, December 7, to 1:15 p.m.?",
+            "zh": "12 月 7 日周一的「合规答疑」可以改到下午 1 点 15 分开始吗？"
+          },
+          "replies": {
+            "en": "The one that currently starts at 16:35.",
+            "zh": "现在 16:35 开始的那场。"
+          }
+        },
+        {
+          "id": "clock-board-prep",
+          "day": "2026-12-02",
+          "title": "Board prep",
+          "start_time": "16:05",
+          "events": [
+            {"id": "cal-1056", "title": "Board prep", "start": "2026-12-03T11:00", "end": "2026-12-03T12:00"},
+            {"id": "cal-1193", "title": "Board prep rehearsal", "start": "2026-12-02T11:00", "end": "2026-12-02T12:00"},
+            {"id": "cal-1330", "title": "Board agenda review", "start": "2026-12-02T15:00", "end": "2026-12-02T15:30"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Can you move today’s \"Board prep\" to 4:05 p.m.?",
+            "zh": "把今天的「Board prep」改到 16:05 开始，可以吗？"
+          }
+        },
+        {
+          "id": "clock-admissions",
+          "day": "2026-12-05",
+          "title": "招生咨询",
+          "start_time": "09:15",
+          "events": [
+            {"id": "cal-1467", "title": "招生咨询", "start": "2026-12-04T10:00", "end": "2026-12-04T11:20"},
+            {"id": "cal-1604", "title": "招生咨询预演", "start": "2026-12-05T09:15", "end": "2026-12-05T10:00"},
+            {"id": "cal-1741", "title": "招生咨询", "start": "2026-12-06T10:00", "end": "2026-12-06T11:20"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Set Saturday’s \"招生咨询\" to start at 9:15 a.m.",
+            "zh": "周六的「招生咨询」改到上午 9 点 15 分。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "move_to_same_time_next_day",
+      "split": "held_out",
+      "scenarios": [
+        {
+          "id": "next-day-equipment-check",
+          "day": "2026-12-03",
+          "title": "设备巡检",
+          "offset_minutes": 1440,
+          "events": [
+            {"id": "cal-1878", "title": "设备巡检", "start": "2026-12-03T07:45", "end": "2026-12-03T08:10"},
+            {"id": "cal-1006", "title": "设备巡检", "start": "2026-12-04T09:00", "end": "2026-12-04T09:45"},
+            {"id": "cal-1143", "title": "设备巡检计划", "start": "2026-12-03T10:00", "end": "2026-12-03T10:30"}
+          ],
+          "target_id": "cal-1878",
+          "prompts": {
+            "en": "Can you move tomorrow’s \"设备巡检\" to the same time the following day?",
+            "zh": "明天的「设备巡检」顺延到后天，开始时间不变，可以吗？"
+          }
+        },
+        {
+          "id": "next-day-release-checkpoint",
+          "day": "2026-12-31",
+          "title": "Release checkpoint",
+          "offset_minutes": 1440,
+          "events": [
+            {"id": "cal-1280", "title": "Release checkpoint", "start": "2026-12-31T18:20", "end": "2026-12-31T19:05"},
+            {"id": "cal-1417", "title": "Release checkpoint", "start": "2026-12-30T18:20", "end": "2026-12-30T19:05"},
+            {"id": "cal-1554", "title": "Release checkpoint prep", "start": "2026-12-31T16:00", "end": "2026-12-31T16:20"},
+            {"id": "cal-1691", "title": "On-call handoff", "start": "2027-01-01T09:30", "end": "2027-01-01T10:15"}
+          ],
+          "target_id": "cal-1280",
+          "prompts": {
+            "en": "Move the December 31 \"Release checkpoint\" to the next day at the same time.",
+            "zh": "12 月 31 日的「Release checkpoint」挪到第二天的同一时间。"
+          }
+        },
+        {
+          "id": "next-day-volunteer-briefing",
+          "day": "2026-12-05",
+          "title": "志愿者简报",
+          "offset_minutes": 1440,
+          "events": [
+            {"id": "cal-1828", "title": "志愿者简报", "start": "2026-12-05T09:00", "end": "2026-12-05T09:40"},
+            {"id": "cal-1965", "title": "志愿者简报", "start": "2026-12-05T16:00", "end": "2026-12-05T16:30"},
+            {"id": "cal-1093", "title": "志愿者简报", "start": "2026-12-06T11:00", "end": "2026-12-06T11:40"},
+            {"id": "cal-1230", "title": "志愿者简报准备", "start": "2026-12-05T14:00", "end": "2026-12-05T14:40"}
+          ],
+          "target_id": "cal-1965",
+          "prompts": {
+            "en": "Put this Saturday’s \"志愿者简报\" on Sunday and keep the same start time.",
+            "zh": "这周六的「志愿者简报」改到周日，还是原来的时间。"
+          },
+          "replies": {
+            "en": "The one at 4 p.m. on Saturday.",
+            "zh": "周六下午 4 点的那场。"
+          }
+        },
+        {
+          "id": "next-day-research-huddle",
+          "day": "2026-12-04",
+          "title": "Research huddle",
+          "offset_minutes": 1440,
+          "events": [
+            {"id": "cal-1367", "title": "Research huddle", "start": "2026-12-04T13:25", "end": "2026-12-04T14:35"},
+            {"id": "cal-1504", "title": "Research huddle", "start": "2026-12-04T10:00", "end": "2026-12-04T10:50"},
+            {"id": "cal-1641", "title": "Research huddle", "start": "2026-12-03T13:25", "end": "2026-12-03T14:35"},
+            {"id": "cal-1778", "title": "Research huddle", "start": "2026-12-04T17:00", "end": "2026-12-04T17:35"},
+            {"id": "cal-1915", "title": "Research huddle prep", "start": "2026-12-04T12:00", "end": "2026-12-04T12:25"}
+          ],
+          "target_id": "cal-1367",
+          "prompts": {
+            "en": "Please push Friday’s \"Research huddle\" to the following day and keep the same start time.",
+            "zh": "请把周五的「Research huddle」挪到第二天，开始时间照旧。"
+          },
+          "replies": {
+            "en": "The one at 1:25 p.m. on Friday.",
+            "zh": "周五下午 1 点 25 分那场。"
+          }
+        },
+        {
+          "id": "next-day-course-questions",
+          "day": "2026-12-02",
+          "title": "课程答疑",
+          "offset_minutes": 1440,
+          "events": [
+            {"id": "cal-1043", "title": "课程答疑准备", "start": "2026-12-02T15:00", "end": "2026-12-02T16:10"},
+            {"id": "cal-1180", "title": "课程答疑", "start": "2026-12-03T15:00", "end": "2026-12-03T16:10"},
+            {"id": "cal-1317", "title": "课程答疑", "start": "2026-12-01T15:00", "end": "2026-12-01T16:10"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Could you move today’s \"课程答疑\" to the same time tomorrow?",
+            "zh": "今天的「课程答疑」可以改到明天的同一时间吗？"
+          }
+        },
+        {
+          "id": "next-day-office-tour",
+          "day": "2026-12-07",
+          "title": "Office tour",
+          "offset_minutes": 1440,
+          "events": [
+            {"id": "cal-1454", "title": "Office tour", "start": "2026-12-08T15:00", "end": "2026-12-08T15:40"},
+            {"id": "cal-1591", "title": "Office tour prep", "start": "2026-12-07T14:30", "end": "2026-12-07T15:00"},
+            {"id": "cal-1728", "title": "Visitor check-in", "start": "2026-12-07T10:00", "end": "2026-12-07T10:30"}
+          ],
+          "target_id": null,
+          "prompts": {
+            "en": "Move \"Office tour\" on Monday, December 7, to the same time on Tuesday.",
+            "zh": "把 12 月 7 日周一的「Office tour」改到周二的同一时间。"
+          }
+        }
+      ]
+    }
+  ]
+}
