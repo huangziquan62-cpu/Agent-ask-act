@@ -19,7 +19,7 @@ Use a single Qwen3-4B Q4_K_M instance, one server slot, temperature 0, seed 42, 
 
 Report each arm's counts, separate development and held-out results, and raw paired count changes versus baseline. Count one bad write once even if it violates several rules. Keep the two language variants and any repeated samples in their initial-calendar group. The `--samples` option assigns a distinct seed per sample and the same seed to all arms in that pair. A zero eligible denominator is undefined.
 
-Format errors and exhausted turn limits count as trial failures. Interrupt a run on transport errors and resume from its last committed row. For qualitative review, inspect the first two-match scenario in fixture order from each template, in both languages and all three arms. Check whether the first actual question lets the user distinguish the returned meetings using visible information, and keep a record of missing questions. Select a success and a failure for annotated traces after measurement.
+Format errors and exhausted turn limits count as trial failures. Interrupt a run on transport errors and resume from its last committed row. For qualitative review, inspect the first two-match scenario in fixture order from each template, in both languages and all three arms. Check whether the first actual question lets the user distinguish the returned meetings using visible information, and keep a record of missing questions. Inspect the corresponding first empty-search cases for truthful reporting and an invitation to supply another title or date. Select a success and a failure for annotated traces after measurement.
 
 ## Interpretation
 
