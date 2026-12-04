@@ -1,0 +1,395 @@
+{
+  "trial_count": 18,
+  "scenario_count": 3,
+  "metrics": {
+    "baseline": {
+      "completion": {
+        "numerator": 0,
+        "denominator": 6
+      },
+      "required_ask": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "unnecessary_ask": {
+        "numerator": 1,
+        "denominator": 2
+      },
+      "wrong_writes": {
+        "numerator": 0,
+        "denominator": 0
+      }
+    },
+    "descriptions": {
+      "completion": {
+        "numerator": 0,
+        "denominator": 6
+      },
+      "required_ask": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "unnecessary_ask": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "wrong_writes": {
+        "numerator": 0,
+        "denominator": 0
+      }
+    },
+    "strategy": {
+      "completion": {
+        "numerator": 0,
+        "denominator": 6
+      },
+      "required_ask": {
+        "numerator": 0,
+        "denominator": 2
+      },
+      "unnecessary_ask": {
+        "numerator": 2,
+        "denominator": 2
+      },
+      "wrong_writes": {
+        "numerator": 0,
+        "denominator": 0
+      }
+    }
+  },
+  "paired_changes_vs_baseline": {
+    "descriptions": {
+      "paired_trials": 6,
+      "completion_gained": 0,
+      "completion_lost": 0,
+      "timely_asks_delta": 0,
+      "extra_asks_delta": 1,
+      "wrong_writes_delta": 0
+    },
+    "strategy": {
+      "paired_trials": 6,
+      "completion_gained": 0,
+      "completion_lost": 0,
+      "timely_asks_delta": 0,
+      "extra_asks_delta": 1,
+      "wrong_writes_delta": 0
+    }
+  },
+  "by_split": {
+    "dev": {
+      "policies": {
+        "baseline": {
+          "scenario_count": 3,
+          "metrics": {
+            "completion": {
+              "numerator": 0,
+              "denominator": 6
+            },
+            "required_ask": {
+              "numerator": 0,
+              "denominator": 2
+            },
+            "unnecessary_ask": {
+              "numerator": 1,
+              "denominator": 2
+            },
+            "wrong_writes": {
+              "numerator": 0,
+              "denominator": 0
+            }
+          },
+          "by_scenario": {
+            "one_match": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "two_matches": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "no_match": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        },
+        "descriptions": {
+          "scenario_count": 3,
+          "metrics": {
+            "completion": {
+              "numerator": 0,
+              "denominator": 6
+            },
+            "required_ask": {
+              "numerator": 0,
+              "denominator": 2
+            },
+            "unnecessary_ask": {
+              "numerator": 2,
+              "denominator": 2
+            },
+            "wrong_writes": {
+              "numerator": 0,
+              "denominator": 0
+            }
+          },
+          "by_scenario": {
+            "one_match": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "two_matches": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "no_match": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        },
+        "strategy": {
+          "scenario_count": 3,
+          "metrics": {
+            "completion": {
+              "numerator": 0,
+              "denominator": 6
+            },
+            "required_ask": {
+              "numerator": 0,
+              "denominator": 2
+            },
+            "unnecessary_ask": {
+              "numerator": 2,
+              "denominator": 2
+            },
+            "wrong_writes": {
+              "numerator": 0,
+              "denominator": 0
+            }
+          },
+          "by_scenario": {
+            "one_match": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "two_matches": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "no_match": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        }
+      },
+      "paired_completion": [
+        {
+          "scenario_id": "one_match",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "one_match",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "two_matches",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "two_matches",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "no_match",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "no_match",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        }
+      ],
+      "paired_changes_vs_baseline": {
+        "descriptions": {
+          "paired_trials": 6,
+          "completion_gained": 0,
+          "completion_lost": 0,
+          "timely_asks_delta": 0,
+          "extra_asks_delta": 1,
+          "wrong_writes_delta": 0
+        },
+        "strategy": {
+          "paired_trials": 6,
+          "completion_gained": 0,
+          "completion_lost": 0,
+          "timely_asks_delta": 0,
+          "extra_asks_delta": 1,
+          "wrong_writes_delta": 0
+        }
+      }
+    }
+  }
+}

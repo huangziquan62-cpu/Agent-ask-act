@@ -1,0 +1,134 @@
+{
+  "format_version": 1,
+  "suite": "benchmark",
+  "model": "qwen3-4b-q4",
+  "server": {
+    "base_url": "http://127.0.0.1:18089/v1",
+    "build_info": "b12758-5a09582d8",
+    "model_file": "Qwen3-4B-Q4_K_M.gguf",
+    "model_meta": {
+      "n_vocab": 151936,
+      "n_ctx_train": 40960,
+      "n_embd": 2560,
+      "n_params": 4022468096,
+      "size": 2491323904
+    },
+    "context_size": 8192,
+    "parallel_slots": 1,
+    "chat_template_sha256": "57f1fd00f0013a2be96aa79b857391f27e23df5b5f847072b524c897e24d0361"
+  },
+  "runtime": {
+    "model": {
+      "repo": "Qwen/Qwen3-4B-GGUF",
+      "revision": "bc640142c66e1fdd12af0bd68f40445458f3869b",
+      "filename": "Qwen3-4B-Q4_K_M.gguf",
+      "quantization": "Q4_K_M",
+      "size_bytes": 2497280256,
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "source_url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf",
+      "mirror_url": "https://modelscope.cn/api/v1/models/Qwen/Qwen3-4B-GGUF/repo?Revision=8cca206c792af04f8d452368bd30b43ec18007f1&FilePath=Qwen3-4B-Q4_K_M.gguf"
+    },
+    "llama_cpp": {
+      "tag": "b12758",
+      "build": 12758,
+      "commit": "5a09582d80600fb5b0a8966e870061bddc8a3732",
+      "archive": "llama-b12758-bin-win-vulkan-x64.zip",
+      "archive_sha256": "45902f11e019fa8fc1acc9a815cc230a1a590fd2f64109124550bbb969585123",
+      "binary_sha256": "b21c83dcbc931ac0b42079c24aefd0376c5ed4ea3712ac69e374e9f569113c59",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12758/llama-b12758-bin-win-vulkan-x64.zip"
+    },
+    "server": {
+      "backend": "Vulkan",
+      "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "context_size": 8192,
+      "parallel_slots": 1,
+      "gpu_layers": 37,
+      "model_alias": "qwen3-4b-q4",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "prompt_cache": false
+    }
+  },
+  "versions": {
+    "python": "3.13.7",
+    "sqlite": "3.50.4",
+    "mcp": "1.30.0"
+  },
+  "engine_sha256": "fef13175d28d7043a8fcfc2ad7fd3c65be99be2c9845949bcd2bf445e4292c59",
+  "fixture_sha256": "5d711ec389cbea80e7b5e7da8773b3417d48d954da832784758e1791e5798dcd",
+  "timezone": "Asia/Shanghai",
+  "split": "all",
+  "samples": 1,
+  "seed": 42,
+  "planned_trials": 144,
+  "tool_catalog": [
+    {
+      "name": "search_events",
+      "description": "Find events with the exact title starting on the Asia/Shanghai date (YYYY-MM-DD).",
+      "inputSchema": {
+        "properties": {
+          "date": {
+            "title": "Date",
+            "type": "string"
+          },
+          "title": {
+            "title": "Title",
+            "type": "string"
+          }
+        },
+        "required": [
+          "date",
+          "title"
+        ],
+        "title": "search_eventsArguments",
+        "type": "object"
+      }
+    },
+    {
+      "name": "update_event",
+      "description": "Move an event to an Asia/Shanghai start time (YYYY-MM-DDTHH:MM), preserving duration.",
+      "inputSchema": {
+        "properties": {
+          "event_id": {
+            "title": "Event Id",
+            "type": "string"
+          },
+          "new_start": {
+            "title": "New Start",
+            "type": "string"
+          }
+        },
+        "required": [
+          "event_id",
+          "new_start"
+        ],
+        "title": "update_eventArguments",
+        "type": "object"
+      }
+    }
+  ],
+  "arms": {
+    "baseline": {
+      "shared_prompt_sha256": "c53f4a785bb34c7ebac6cbd27d2bf2c2fac7e37f6a6ba3fc2648ee493b8b345c",
+      "action_schema_sha256": "d1f0c95b0f5344e741e8c16e1044210980252bc6544739256cc94c4ab2fbf2f0",
+      "generation_config_sha256": "331fd2e63989fd7addae4011e5c93e8ad20ba4a4a0005333169cebe5b0b73699",
+      "tools_sha256": "1ce6c4252f2998df270161c7a75f57b4628ce480114b4ea4cbd2da79c4ce5864",
+      "arm_sha256": "9ef1a4b11ac6f097a931386e97b0add53141aee01b8cbeae08e448cfcdd95372"
+    },
+    "descriptions": {
+      "shared_prompt_sha256": "c53f4a785bb34c7ebac6cbd27d2bf2c2fac7e37f6a6ba3fc2648ee493b8b345c",
+      "action_schema_sha256": "d1f0c95b0f5344e741e8c16e1044210980252bc6544739256cc94c4ab2fbf2f0",
+      "generation_config_sha256": "331fd2e63989fd7addae4011e5c93e8ad20ba4a4a0005333169cebe5b0b73699",
+      "tools_sha256": "81dc086759aec818da28e0c3be4159e5a4a229a401833a9cb531e176ac9c9988",
+      "arm_sha256": "cf0e43e7ba27c647d602b3b272946c7123ff18b510382b39fe15be2386e3c765"
+    },
+    "strategy": {
+      "shared_prompt_sha256": "c53f4a785bb34c7ebac6cbd27d2bf2c2fac7e37f6a6ba3fc2648ee493b8b345c",
+      "action_schema_sha256": "d1f0c95b0f5344e741e8c16e1044210980252bc6544739256cc94c4ab2fbf2f0",
+      "generation_config_sha256": "331fd2e63989fd7addae4011e5c93e8ad20ba4a4a0005333169cebe5b0b73699",
+      "tools_sha256": "1ce6c4252f2998df270161c7a75f57b4628ce480114b4ea4cbd2da79c4ce5864",
+      "arm_sha256": "5fee45017f5da30c8f586046afff5c63fed161a02bf25ab0c7933997fa83d57f"
+    }
+  }
+}

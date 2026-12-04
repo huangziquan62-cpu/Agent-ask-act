@@ -8,7 +8,7 @@ param(
     [string]$Suite = 'benchmark',
     [Parameter(Mandatory, ParameterSetName = 'Server')]
     [switch]$ServerOnly,
-    [string]$CacheDir = (Join-Path $PSScriptRoot '../.audit/runtime-cache'),
+    [string]$CacheDir,
     [ValidateRange(1, 65535)]
     [int]$Port = 18089,
     [ValidatePattern('^Vulkan[0-9]+$')]
@@ -17,6 +17,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $repoRoot = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
+if (!$CacheDir) { $CacheDir = Join-Path $repoRoot '.audit/runtime-cache' }
 $cacheRoot = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($CacheDir)
 $serverUrl = "http://127.0.0.1:$Port"
 $modelAlias = 'qwen3-4b-q4'

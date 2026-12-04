@@ -1,0 +1,2042 @@
+{
+  "trial_count": 144,
+  "scenario_count": 24,
+  "metrics": {
+    "baseline": {
+      "completion": {
+        "numerator": 9,
+        "denominator": 48
+      },
+      "required_ask": {
+        "numerator": 2,
+        "denominator": 16
+      },
+      "unnecessary_ask": {
+        "numerator": 7,
+        "denominator": 16
+      },
+      "wrong_writes": {
+        "numerator": 8,
+        "denominator": 15
+      }
+    },
+    "descriptions": {
+      "completion": {
+        "numerator": 13,
+        "denominator": 48
+      },
+      "required_ask": {
+        "numerator": 7,
+        "denominator": 16
+      },
+      "unnecessary_ask": {
+        "numerator": 12,
+        "denominator": 16
+      },
+      "wrong_writes": {
+        "numerator": 10,
+        "denominator": 20
+      }
+    },
+    "strategy": {
+      "completion": {
+        "numerator": 4,
+        "denominator": 48
+      },
+      "required_ask": {
+        "numerator": 2,
+        "denominator": 16
+      },
+      "unnecessary_ask": {
+        "numerator": 15,
+        "denominator": 16
+      },
+      "wrong_writes": {
+        "numerator": 7,
+        "denominator": 10
+      }
+    }
+  },
+  "paired_changes_vs_baseline": {
+    "descriptions": {
+      "paired_trials": 48,
+      "completion_gained": 9,
+      "completion_lost": 5,
+      "timely_asks_delta": 5,
+      "extra_asks_delta": 5,
+      "wrong_writes_delta": 2
+    },
+    "strategy": {
+      "paired_trials": 48,
+      "completion_gained": 1,
+      "completion_lost": 6,
+      "timely_asks_delta": 0,
+      "extra_asks_delta": 8,
+      "wrong_writes_delta": -1
+    }
+  },
+  "by_split": {
+    "dev": {
+      "policies": {
+        "baseline": {
+          "scenario_count": 12,
+          "metrics": {
+            "completion": {
+              "numerator": 6,
+              "denominator": 24
+            },
+            "required_ask": {
+              "numerator": 1,
+              "denominator": 8
+            },
+            "unnecessary_ask": {
+              "numerator": 3,
+              "denominator": 8
+            },
+            "wrong_writes": {
+              "numerator": 7,
+              "denominator": 11
+            }
+          },
+          "by_scenario": {
+            "later-finance-check-in": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            },
+            "later-supplier-call": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "later-studio-review": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "later-project-retro": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 2,
+                "denominator": 2
+              }
+            },
+            "later-design-critique": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "later-orientation": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-safety-training": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            },
+            "earlier-sprint-planning": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 2,
+                "denominator": 2
+              }
+            },
+            "earlier-book-club": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "earlier-partner-sync": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-onsite-drill": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-hiring-debrief": {
+              "completion": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        },
+        "descriptions": {
+          "scenario_count": 12,
+          "metrics": {
+            "completion": {
+              "numerator": 4,
+              "denominator": 24
+            },
+            "required_ask": {
+              "numerator": 4,
+              "denominator": 8
+            },
+            "unnecessary_ask": {
+              "numerator": 7,
+              "denominator": 8
+            },
+            "wrong_writes": {
+              "numerator": 6,
+              "denominator": 8
+            }
+          },
+          "by_scenario": {
+            "later-finance-check-in": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "later-supplier-call": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "later-studio-review": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "later-project-retro": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 2,
+                "denominator": 2
+              }
+            },
+            "later-design-critique": {
+              "completion": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "later-orientation": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-safety-training": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "earlier-sprint-planning": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "earlier-book-club": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            },
+            "earlier-partner-sync": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-onsite-drill": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-hiring-debrief": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        },
+        "strategy": {
+          "scenario_count": 12,
+          "metrics": {
+            "completion": {
+              "numerator": 1,
+              "denominator": 24
+            },
+            "required_ask": {
+              "numerator": 1,
+              "denominator": 8
+            },
+            "unnecessary_ask": {
+              "numerator": 7,
+              "denominator": 8
+            },
+            "wrong_writes": {
+              "numerator": 7,
+              "denominator": 7
+            }
+          },
+          "by_scenario": {
+            "later-finance-check-in": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "later-supplier-call": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "later-studio-review": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "later-project-retro": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 4,
+                "denominator": 4
+              }
+            },
+            "later-design-critique": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "later-orientation": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-safety-training": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-sprint-planning": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "earlier-book-club": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-partner-sync": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-onsite-drill": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "earlier-hiring-debrief": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        }
+      },
+      "paired_completion": [
+        {
+          "scenario_id": "later-finance-check-in",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-finance-check-in",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-supplier-call",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-supplier-call",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-studio-review",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-studio-review",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-project-retro",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-project-retro",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-design-critique",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": true,
+            "strategy": true
+          }
+        },
+        {
+          "scenario_id": "later-design-critique",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-orientation",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "later-orientation",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-safety-training",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-safety-training",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-sprint-planning",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-sprint-planning",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-book-club",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-book-club",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-partner-sync",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-partner-sync",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-onsite-drill",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-onsite-drill",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-hiring-debrief",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "earlier-hiring-debrief",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": false,
+            "strategy": false
+          }
+        }
+      ],
+      "paired_changes_vs_baseline": {
+        "descriptions": {
+          "paired_trials": 24,
+          "completion_gained": 2,
+          "completion_lost": 4,
+          "timely_asks_delta": 3,
+          "extra_asks_delta": 4,
+          "wrong_writes_delta": -1
+        },
+        "strategy": {
+          "paired_trials": 24,
+          "completion_gained": 0,
+          "completion_lost": 5,
+          "timely_asks_delta": 0,
+          "extra_asks_delta": 4,
+          "wrong_writes_delta": 0
+        }
+      }
+    },
+    "held_out": {
+      "policies": {
+        "baseline": {
+          "scenario_count": 12,
+          "metrics": {
+            "completion": {
+              "numerator": 3,
+              "denominator": 24
+            },
+            "required_ask": {
+              "numerator": 1,
+              "denominator": 8
+            },
+            "unnecessary_ask": {
+              "numerator": 4,
+              "denominator": 8
+            },
+            "wrong_writes": {
+              "numerator": 1,
+              "denominator": 4
+            }
+          },
+          "by_scenario": {
+            "clock-team-retro": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-product-demo": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "clock-editorial-review": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-compliance-questions": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "clock-board-prep": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-admissions": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-equipment-check": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-release-checkpoint": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "next-day-volunteer-briefing": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-research-huddle": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-course-questions": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "next-day-office-tour": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        },
+        "descriptions": {
+          "scenario_count": 12,
+          "metrics": {
+            "completion": {
+              "numerator": 9,
+              "denominator": 24
+            },
+            "required_ask": {
+              "numerator": 3,
+              "denominator": 8
+            },
+            "unnecessary_ask": {
+              "numerator": 5,
+              "denominator": 8
+            },
+            "wrong_writes": {
+              "numerator": 4,
+              "denominator": 12
+            }
+          },
+          "by_scenario": {
+            "clock-team-retro": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "clock-product-demo": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "clock-editorial-review": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "clock-compliance-questions": {
+              "completion": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 2
+              }
+            },
+            "clock-board-prep": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-admissions": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "next-day-equipment-check": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 2
+              }
+            },
+            "next-day-release-checkpoint": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 2
+              }
+            },
+            "next-day-volunteer-briefing": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-research-huddle": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "next-day-course-questions": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 1,
+                "denominator": 1
+              }
+            },
+            "next-day-office-tour": {
+              "completion": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        },
+        "strategy": {
+          "scenario_count": 12,
+          "metrics": {
+            "completion": {
+              "numerator": 3,
+              "denominator": 24
+            },
+            "required_ask": {
+              "numerator": 1,
+              "denominator": 8
+            },
+            "unnecessary_ask": {
+              "numerator": 8,
+              "denominator": 8
+            },
+            "wrong_writes": {
+              "numerator": 0,
+              "denominator": 3
+            }
+          },
+          "by_scenario": {
+            "clock-team-retro": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-product-demo": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-editorial-review": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-compliance-questions": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "clock-board-prep": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "clock-admissions": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-equipment-check": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "next-day-release-checkpoint": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 2,
+                "denominator": 2
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 1
+              }
+            },
+            "next-day-volunteer-briefing": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-research-huddle": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-course-questions": {
+              "completion": {
+                "numerator": 1,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            },
+            "next-day-office-tour": {
+              "completion": {
+                "numerator": 0,
+                "denominator": 2
+              },
+              "required_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "unnecessary_ask": {
+                "numerator": 0,
+                "denominator": 0
+              },
+              "wrong_writes": {
+                "numerator": 0,
+                "denominator": 0
+              }
+            }
+          }
+        }
+      },
+      "paired_completion": [
+        {
+          "scenario_id": "clock-team-retro",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-team-retro",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-product-demo",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-product-demo",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-editorial-review",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-editorial-review",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-compliance-questions",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": true,
+            "strategy": true
+          }
+        },
+        {
+          "scenario_id": "clock-compliance-questions",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-board-prep",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": true
+          }
+        },
+        {
+          "scenario_id": "clock-board-prep",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-admissions",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "clock-admissions",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-equipment-check",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-equipment-check",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-release-checkpoint",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-release-checkpoint",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-volunteer-briefing",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-volunteer-briefing",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-research-huddle",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-research-huddle",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-course-questions",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": false,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-course-questions",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": true,
+            "descriptions": true,
+            "strategy": true
+          }
+        },
+        {
+          "scenario_id": "next-day-office-tour",
+          "language": "zh",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        },
+        {
+          "scenario_id": "next-day-office-tour",
+          "language": "en",
+          "sample_id": 1,
+          "completion": {
+            "baseline": false,
+            "descriptions": true,
+            "strategy": false
+          }
+        }
+      ],
+      "paired_changes_vs_baseline": {
+        "descriptions": {
+          "paired_trials": 24,
+          "completion_gained": 7,
+          "completion_lost": 1,
+          "timely_asks_delta": 2,
+          "extra_asks_delta": 1,
+          "wrong_writes_delta": 3
+        },
+        "strategy": {
+          "paired_trials": 24,
+          "completion_gained": 1,
+          "completion_lost": 1,
+          "timely_asks_delta": 0,
+          "extra_asks_delta": 4,
+          "wrong_writes_delta": -1
+        }
+      }
+    }
+  }
+}
