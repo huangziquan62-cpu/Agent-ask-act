@@ -14,6 +14,13 @@ class CalendarClient:
     def __init__(self, session: ClientSession) -> None:
         self._session = session
 
+    async def list_tools(self) -> list[dict[str, Any]]:
+        catalog = await self._session.list_tools()
+        return [
+            {"name": tool.name, "description": tool.description, "inputSchema": tool.inputSchema}
+            for tool in catalog.tools
+        ]
+
     async def call(self, name: str, args: dict[str, Any]) -> dict[str, Any]:
         try:
             result = await self._session.call_tool(name, arguments=args)

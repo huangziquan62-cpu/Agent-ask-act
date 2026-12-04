@@ -54,9 +54,32 @@ async def run_demo(out: Path) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run both scripted controls on the frozen calendar cases.")
+    parser = argparse.ArgumentParser(description="Evaluate a calendar agent. Default: run the offline scripted demo.")
     parser.add_argument("--out", type=Path, help="Create this directory for the results (default: runs/<unique id>).")
+    commands = parser.add_subparsers(dest="command")
+    experiment = commands.add_parser("experiment", help="Run or resume the three paired llama.cpp arms.")
+    experiment.add_argument("--base-url", default="http://127.0.0.1:18089/v1")
+    experiment.add_argument("--model", default="qwen3-4b-q4")
+    experiment.add_argument("--out", required=True, type=Path)
+    experiment.add_argument("--split", choices=("dev", "held_out", "all"), default="all")
+    experiment.add_argument("--suite", choices=("benchmark", "demo"), default="benchmark",
+                            help="Use demo for the same Thursday request against three initial calendars.")
+    experiment.add_argument("--samples", type=int, default=1)
+    experiment.add_argument("--seed", type=int, default=42)
+    experiment.add_argument("--runtime-metadata", type=Path)
+    audit = commands.add_parser("audit", help="Recompute a saved experiment without a model.")
+    audit.add_argument("directory", type=Path)
+    audit.add_argument("--replay-tools", action="store_true", help="Drive all recorded actions through fresh MCP calendars.")
     args = parser.parse_args()
+    if args.command == "experiment":
+        from .experiment import run_experiment
+        asyncio.run(run_experiment(args.out, args.base_url, args.model, args.split,
+                                  args.samples, args.seed, args.runtime_metadata, args.suite))
+        return
+    if args.command == "audit":
+        from .audit import audit_experiment
+        asyncio.run(audit_experiment(args.directory, args.replay_tools))
+        return
     if args.out is None:
         directory = Path("runs")
         directory.mkdir(exist_ok=True)

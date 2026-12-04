@@ -4,7 +4,7 @@ from pathlib import Path
 
 from .calendar.client import connect
 from .calendar.store import seed, snapshot
-from .domain import Ask, Finish, Policy, Request, Scenario, Timeline, Tool
+from .domain import Ask, Finish, InvalidAction, Policy, Request, Scenario, Timeline, Tool
 from .evaluation.grading import grade, is_grounded_question
 
 
@@ -21,7 +21,11 @@ async def run_trial(scenario: Scenario, request: Request, policy: Policy, databa
     async with connect(database) as calendar:
         for _ in range(16):
             history = [{k: v for k, v in step.items() if k != "selected_id"} for step in timeline]
-            action = policy.next_action(request, deepcopy(history))
+            try:
+                action = policy.next_action(request, deepcopy(history))
+            except InvalidAction as error:
+                record("error", message=str(error))
+                break
             if isinstance(action, Tool):
                 result = await calendar.call(action.name, action.arguments)
                 record("tool", **asdict(action), result=result)
