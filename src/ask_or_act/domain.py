@@ -55,5 +55,9 @@ Action = Tool | Ask | Finish
 Timeline = list[dict[str, Any]]
 
 
+class InvalidAction(ValueError):
+    """The policy failed to produce a complete action."""
+
+
 class Policy(Protocol):
     def next_action(self, request: Request, timeline: Timeline) -> Action: ...
