@@ -3,6 +3,9 @@
 param(
     [Parameter(ParameterSetName = 'Experiment')]
     [string]$Out = ('runs/local-' + (Get-Date -Format 'yyyyMMdd-HHmmss')),
+    [Parameter(ParameterSetName = 'Experiment')]
+    [ValidateSet('benchmark', 'demo')]
+    [string]$Suite = 'benchmark',
     [Parameter(Mandatory, ParameterSetName = 'Server')]
     [switch]$ServerOnly,
     [string]$CacheDir = (Join-Path $PSScriptRoot '../.audit/runtime-cache'),
@@ -39,29 +42,30 @@ $llamaCpp = [ordered]@{
 $llamaCpp.source_url = "https://github.com/ggml-org/llama.cpp/releases/download/$($llamaCpp.tag)/$($llamaCpp.archive)"
 
 function Get-PinnedFile([string]$Name, [string]$Sha256, [long]$Size, [string[]]$Urls) {
+    $PSNativeCommandUseErrorActionPreference = $false
     $path = Join-Path $cacheRoot $Name
     if ((Test-Path -LiteralPath $path -PathType Leaf) -and
         (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -eq $Sha256) {
         return $path
     }
 
-    foreach ($url in $Urls) {
-        $partial = "$path.$(([uri]$url).Host).part"
-        if ((Test-Path -LiteralPath $partial -PathType Leaf) -and
-            (Get-Item -LiteralPath $partial).Length -ge $Size) {
-            if ((Get-FileHash -LiteralPath $partial -Algorithm SHA256).Hash -eq $Sha256) {
-                Move-Item -LiteralPath $partial -Destination $path -Force
-                return $path
+    $partial = "$path.part"
+    for ($attempt = 0; $attempt -lt 3; $attempt++) {
+        foreach ($url in $Urls) {
+            if (!(Test-Path -LiteralPath $partial -PathType Leaf) -or
+                (Get-Item -LiteralPath $partial).Length -lt $Size) {
+                Write-Host "Downloading $Name from $(([uri]$url).Host)"
+                & curl.exe --fail --location --connect-timeout 15 --speed-time 30 --speed-limit 16384 `
+                    --continue-at - --output $partial $url
             }
-            Remove-Item -LiteralPath $partial
-        }
-
-        Write-Host "Downloading $Name from $(([uri]$url).Host)"
-        & curl.exe --fail --location --retry 3 --continue-at - --output $partial $url
-        if ($LASTEXITCODE -eq 0 -and
-            (Get-FileHash -LiteralPath $partial -Algorithm SHA256).Hash -eq $Sha256) {
-            Move-Item -LiteralPath $partial -Destination $path -Force
-            return $path
+            if ((Test-Path -LiteralPath $partial -PathType Leaf) -and
+                (Get-Item -LiteralPath $partial).Length -ge $Size) {
+                if ((Get-FileHash -LiteralPath $partial -Algorithm SHA256).Hash -eq $Sha256) {
+                    Move-Item -LiteralPath $partial -Destination $path -Force
+                    return $path
+                }
+                Remove-Item -LiteralPath $partial
+            }
         }
     }
     throw "Could not download and verify SHA-256 for $Name in $cacheRoot."
@@ -107,22 +111,36 @@ try {
         throw 'llama-server.exe does not match the pinned release.'
     }
 
-    $devices = & $exe --list-devices
-    if ($LASTEXITCODE -ne 0) {
+    $deviceList = Join-Path $logDir 'devices.txt'
+    $deviceLog = Join-Path $logDir 'devices.log'
+    $probeProcess = Start-Process -FilePath $exe -ArgumentList '--verbose', '--list-devices' -WindowStyle Hidden `
+        -WorkingDirectory $runtimeDir -RedirectStandardOutput $deviceList -RedirectStandardError $deviceLog -Wait -PassThru
+    if ($probeProcess.ExitCode -ne 0) {
         throw 'llama-server could not enumerate Vulkan devices.'
     }
-    if (!$Device) {
-        $match = $devices | Select-String '^\s*(Vulkan[0-9]+): NVIDIA GeForce RTX 5070\b' | Select-Object -First 1
-        if (!$match) {
-            throw "RTX 5070 unavailable. Pass -Device with a Vulkan device from this list: $devices"
+    $devices = Select-String -LiteralPath $deviceList -Pattern '^\s*(Vulkan[0-9]+): (.+) \(\d+ MiB, (\d+) MiB free\)' |
+        ForEach-Object {
+            $values = $_.Matches[0].Groups
+            [pscustomobject]@{
+                Id = $values[1].Value
+                Name = $values[2].Value
+                FreeMiB = [int]$values[3].Value
+            }
         }
-        $Device = $match.Matches[0].Groups[1].Value
+    if ($Device) {
+        $selected = $devices | Where-Object Id -eq $Device
+    } else {
+        $discrete = Select-String -LiteralPath $deviceLog -Pattern 'ggml_vulkan: (\d+) = .+ \| uma: 0 \|' |
+            ForEach-Object { 'Vulkan' + $_.Matches[0].Groups[1].Value }
+        $selected = $devices | Where-Object { $_.Id -in $discrete } |
+            Sort-Object @{ Expression = { $_.Name -match '^NVIDIA GeForce RTX 5070\b' }; Descending = $true },
+                @{ Expression = 'FreeMiB'; Descending = $true } | Select-Object -First 1
     }
-    $deviceLine = $devices | Select-String "^\s*${Device}: (.+) \(\d+ MiB, \d+ MiB free\)" | Select-Object -First 1
-    if (!$deviceLine) {
-        throw "Vulkan device $Device unavailable. Detected devices: $devices"
+    if (!$selected) {
+        throw "No matching Vulkan GPU. Check $deviceList and pass a listed name with -Device."
     }
-    $gpu = $deviceLine.Matches[0].Groups[1].Value
+    $Device = $selected.Id
+    $gpu = $selected.Name
 
     $serverArgs = @(
         '--model', ('"' + $modelPath + '"'),
@@ -194,7 +212,7 @@ try {
     }
     Push-Location -LiteralPath $repoRoot
     try {
-        & $uv run --locked ask-or-act experiment --base-url "$serverUrl/v1" --model $modelAlias `
+        & $uv run --locked ask-or-act experiment --suite $Suite --base-url "$serverUrl/v1" --model $modelAlias `
             --runtime-metadata $metadataPath --out $outputPath
         if ($LASTEXITCODE -ne 0) {
             throw "The experiment exited with code $LASTEXITCODE."
